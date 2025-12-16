@@ -1,0 +1,161 @@
+.create-tasks-button {
+  padding: 8px 16px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.create-tasks-button:hover {
+  background: #45a049;
+}
+
+.task-creator {
+  border: 2px solid #4CAF50;
+  border-radius: 6px;
+  padding: 16px;
+  background: #f9fff9;
+  margin-bottom: 16px;
+}
+
+.task-creator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.task-creator-header h4 {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.close-button {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #666;
+  padding: 0 4px;
+  transition: color 0.3s;
+}
+
+.close-button:hover:not(:disabled) {
+  color: #333;
+}
+
+.close-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.instruction {
+  margin: 0 0 12px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.variant-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.variant-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: white;
+}
+
+.variant-option:hover {
+  border-color: #4CAF50;
+  background: #f0fff0;
+}
+
+.variant-option.selected {
+  border-color: #4CAF50;
+  background: #e8f5e9;
+}
+
+.variant-option input[type="checkbox"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.variant-label {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.task-creator-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.submit-button {
+  flex: 1;
+  padding: 10px 16px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.submit-button:hover:not(:disabled) {
+  background: #45a049;
+}
+
+.submit-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.clear-button {
+  padding: 10px 16px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.clear-button:hover:not(:disabled) {
+  background: #d32f2f;
+}
+
+.clear-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.error-message {
+  padding: 10px;
+  background: #fee;
+  border: 1px solid #fcc;
+  border-radius: 4px;
+  color: #c33;
+  font-size: 14px;
+  margin-top: 8px;
+}

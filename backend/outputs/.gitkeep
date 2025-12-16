@@ -1,0 +1,2 @@
+# This file ensures the outputs folder is tracked by Git
+# Actual output files are ignored via .gitignore
